@@ -35,7 +35,6 @@ public class $class_name {
         
     }
 
-    // Local test runner
     public static void main(String[] args) {
         $class_name solution = new $class_name();
         
